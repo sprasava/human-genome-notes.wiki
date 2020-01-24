@@ -1,5 +1,7 @@
 Do over: Chose sin3b
 ``grep -e SIN3B metadata.tsv | wc -l``
+
+***
 Output: 44
 ``grep -e SIN3B metadata.tsv | grep -e fastq | wc -l``
 Output: 4
